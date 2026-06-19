@@ -80,7 +80,6 @@ Developed an interactive Streamlit-based Risk Intelligence Platform that combine
 * Decision-support recommendations
 
 ---
-
 ## Result
 
 * Analyzed 99,441+ e-commerce orders
@@ -91,7 +90,6 @@ Developed an interactive Streamlit-based Risk Intelligence Platform that combine
 * Combined SQL, Analytics, BI, Machine Learning, and Streamlit into a single business solution
 
 ---
-
 # Technology Stack
 
 ### Database
@@ -122,7 +120,6 @@ Developed an interactive Streamlit-based Risk Intelligence Platform that combine
 * Streamlit
 
 ---
-
 # Project Workflow
 
 Olist Brazilian E-Commerce Dataset
@@ -135,7 +132,6 @@ Olist Brazilian E-Commerce Dataset
 → Streamlit Risk Intelligence Platform
 
 ---
-
 # Business Value
 
 * Identify potentially risky orders early
@@ -144,5 +140,5 @@ Olist Brazilian E-Commerce Dataset
 * Support proactive business decision-making
 * Reduce operational and service-related risks
 
-M.Sc. Data Science
+
 
